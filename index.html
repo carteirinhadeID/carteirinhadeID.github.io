@@ -1056,7 +1056,7 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
       ev('clique_'+o.id);cl('set','oferta_clicada',o.id);cl('upgrade','clique_checkout');return;
     }
     var href=a.getAttribute('href')||'';
-    if(/wa.me/55/.test(href)){ev('whatsapp_suporte');return}
+    if(href.indexOf('wa.me/55')>-1){ev('whatsapp_suporte');return}
     if(a.hasAttribute('data-play')){ev('tutorial_play',{inicio_seg:parseInt(a.getAttribute('data-play'),10)||0});return}
     if(a.id==='tpp-sh-wa'||a.id==='tpp-sh-more'||a.id==='tpp-sh-copy'){ev('share',{method:a.id.replace('tpp-sh-','')});return}
     if(a.hasAttribute('data-go')){ev('ir_para_passo',{passo:a.getAttribute('data-go')});return}
