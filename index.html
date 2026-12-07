@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Rastreamento: Google Analytics (Carteirinha) + Microsoft Clarity (Carteirinha) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VLSEYPM08S"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-VLSEYPM08S');
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zpfs3y0voe");
+</script>
 	<meta charset="UTF-8">
 			<title>Passo a passo – Carteirinha de Estudante - FESN - Carteirinha de estudante válida em todo o Brasil</title>
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -1030,6 +1039,38 @@ var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/meiaentradaestudante.org\
 /*! This file is auto-generated */
 var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
 //# sourceURL=https://meiaentradaestudante.org/wp-includes/js/wp-emoji-loader.min.js
+</script><script>
+/* marcações: cada ação vira evento no Analytics e no Clarity (o Clarity também guarda a origem da visita) */
+(function(){
+  function ga(){try{gtag.apply(null,arguments)}catch(e){}}
+  function cl(){try{clarity.apply(null,arguments)}catch(e){}}
+  function ev(nome,dados){ga('event',nome,dados||{});cl('event',nome)}
+  /* origem da visita no Clarity, para filtrar as gravações por vídeo/rede */
+  try{var p=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign','utm_content','src'].forEach(function(k){var v=p.get(k);if(v)cl('set',k,v)})}catch(e){}
+  var ofertas={'tpp-buy-digital':{id:'digital',nome:'Carteirinha Digital',preco:39.90},'tpp-buy-fisica':{id:'fisica_digital',nome:'Carteirinha Física + Digital',preco:65.90}};
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a,button'):null;if(!a)return;
+    var o=ofertas[a.id];
+    if(o){
+      ev('begin_checkout',{currency:'BRL',value:o.preco,items:[{item_id:o.id,item_name:o.nome,price:o.preco,quantity:1}]});
+      ev('clique_'+o.id);cl('set','oferta_clicada',o.id);cl('upgrade','clique_checkout');return;
+    }
+    var href=a.getAttribute('href')||'';
+    if(/wa.me/55/.test(href)){ev('whatsapp_suporte');return}
+    if(a.hasAttribute('data-play')){ev('tutorial_play',{inicio_seg:parseInt(a.getAttribute('data-play'),10)||0});return}
+    if(a.id==='tpp-sh-wa'||a.id==='tpp-sh-more'||a.id==='tpp-sh-copy'){ev('share',{method:a.id.replace('tpp-sh-','')});return}
+    if(a.hasAttribute('data-go')){ev('ir_para_passo',{passo:a.getAttribute('data-go')});return}
+  },true);
+  /* até onde a pessoa chegou: cada passo visto conta uma vez */
+  var vistos={};
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){
+      var id=x.target.id;if(x.isIntersecting&&!vistos[id]){vistos[id]=1;ev('viu_'+id);if(id==='comprar')ga('event','view_item_list',{item_list_name:'Ofertas'})}
+    })},{threshold:.35});
+    ['comprovante','comprar','formulario'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+  }
+})();
 </script>
+
 	</body>
 </html>
